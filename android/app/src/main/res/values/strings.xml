@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Beakside Sprint</string>
+
+    <string name="app_title">BEAKSIDE SPRINT</string>
+    <string name="splash_tagline">TWO RAILS · ONE DASH</string>
+    <string name="splash_loading">LOADING SIGNAL</string>
+
+    <string name="menu_best">BEST</string>
+    <string name="btn_start_run">PLAY</string>
+    <string name="menu_hint">TOUCH A LANE TO SWITCH · DASH CLEARS A SEALED GATE</string>
+    <string name="menu_rules">RULES</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="menu_no_run">NO RUN LOGGED YET</string>
+
+    <string name="stat_top_combo">TOP COMBO</string>
+    <string name="stat_flags">FLAGS</string>
+    <string name="stat_distance">DISTANCE</string>
+    <string name="stat_dash_banked">DASH BANKED</string>
+
+    <string name="hud_score">SCORE</string>
+    <string name="hud_combo">COMBO</string>
+    <string name="game_hint">TOUCH A LANE TO SWITCH LANES · DASH BUTTON CLEARS SEALED GATES</string>
+    <string name="btn_dash">GO</string>
+    <string name="banner_perfect_dash">PERFECT DASH</string>
+    <string name="banner_dash">CLEARED</string>
+    <string name="banner_shield_hold">SHIELD HOLD</string>
+    <string name="banner_ready">RAILS LIVE</string>
+
+    <string name="pause_title">HOLDING PATTERN</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_menu">MENU</string>
+
+    <string name="over_rails_down">RAILS DOWN</string>
+    <string name="over_signal_delivered">SIGNAL DELIVERED</string>
+    <string name="over_run_aborted">RUN ABORTED</string>
+    <string name="over_score">SCORE</string>
+    <string name="over_new_best">NEW BEST</string>
+    <string name="over_no_signal">NO SIGNAL CAUGHT THIS RUN</string>
+    <string name="over_pace">PACE</string>
+    <string name="btn_play_again">PLAY AGAIN</string>
+
+    <string name="rules_title">RULES</string>
+    <string name="rules_rails_title">RAILS</string>
+    <string name="rules_rails_body">Touch a lane to throw the courier onto the other rail.</string>
+    <string name="rules_flags_title">FLAGS</string>
+    <string name="rules_flags_body">Three flags in a row raise the multiplier. A missed one resets it.</string>
+    <string name="rules_dash_title">DASH</string>
+    <string name="rules_dash_body">The dash button spends a charge to punch through a sealed gate.</string>
+    <string name="rules_feathers_title">FEATHERS</string>
+    <string name="rules_feathers_body">Three feathers. Each contact costs one, the run ends at zero.</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_control">CONTROL</string>
+    <string name="settings_control_track">TRACK TOUCH</string>
+    <string name="settings_control_pads">TWIN PADS</string>
+    <string name="settings_control_body">A full-track toggle, or two absolute rail pads.</string>
+    <string name="settings_pace">PACE</string>
+    <string name="settings_pace_steady">STEADY</string>
+    <string name="settings_pace_swift">SWIFT</string>
+    <string name="settings_pace_body">Steady opens slower, swift starts at speed.</string>
+    <string name="settings_hints">LANE HINTS</string>
+    <string name="settings_hints_body">Beacon markers and the courier trail.</string>
+    <string name="settings_on">ON</string>
+    <string name="settings_off">OFF</string>
+    <string name="btn_back">BACK</string>
+
+    <string name="fmt_multiplier">×%1$d</string>
+    <string name="fmt_metres">%1$d M</string>
+    <string name="fmt_dash_charges">DASH %1$d</string>
+
+    <string name="cd_logo">Beakside Sprint emblem</string>
+    <string name="cd_bird">Courier bird riding the signal rails</string>
+    <string name="cd_dash_cell">Dash charge emblem</string>
+    <string name="cd_pause">Pause the run</string>
+    <string name="cd_lane_left">Hold the left rail</string>
+    <string name="cd_lane_right">Hold the right rail</string>
+
+    <string name="state_dash_ready">Dash ready</string>
+    <string name="state_dash_unavailable">Dash unavailable</string>
+    <string name="state_feathers">Feathers remaining %1$d of %2$d</string>
+    <string name="state_score">Score %1$d, multiplier %2$d</string>
+    <string name="state_option_selected">Selected</string>
+    <string name="state_option_idle">Not selected</string>
+</resources>
